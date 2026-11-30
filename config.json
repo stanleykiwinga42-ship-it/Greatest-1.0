@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "run_id": "1",
+  "enable_buy": true,
+  "enable_sell": true,
+  "require_bias": true,
+  "use_premium_discount": true,
+  "use_breakeven": true,
+  "breakeven_at_r": 1.0,
+  "min_rr": 2.0,
+  "london_kz": "07:00-10:30",
+  "ny_kz": "12:30-16:00",
+  "min_risk": 1.0,
+  "max_risk": 15.0,
+  "max_trades_day": 3,
+  "max_losses_day": 2,
+  "expiry_candles": 12,
+  "blackout_text": ""
+}
