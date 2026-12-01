@@ -1,1 +1,33 @@
-{}
+{
+ "start_id": "1",
+ "start_ms": 1796105571708.8,
+ "alerted": {},
+ "snapshot": {
+  "bias": {
+   "bias": "BEAR",
+   "range_high": 3636.23141,
+   "range_low": 3588.6026,
+   "mid": 3612.4170050000002
+  },
+  "levels": [
+   {
+    "name": "PREV DAY HIGH",
+    "price": 3700.96225
+   },
+   {
+    "name": "PREV DAY LOW",
+    "price": 3609.19623
+   }
+  ],
+  "atr": 6.251997142857168,
+  "price": 3632.01938,
+  "session": "ASIA",
+  "killzone": false,
+  "last_candle": "2026-12-01 06:05",
+  "setups": []
+ },
+ "updated_at_ms": 1796105571708.8,
+ "heartbeat_ms": 1796105571708.8,
+ "paused": false,
+ "last_error": null
+}
