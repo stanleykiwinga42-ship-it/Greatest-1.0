@@ -5,9 +5,9 @@
  "snapshot": {
   "bias": {
    "bias": "BEAR",
-   "range_high": 3620.05253,
+   "range_high": 3619.80725,
    "range_low": 3571.30102,
-   "mid": 3595.676775
+   "mid": 3595.554135
   },
   "levels": [
    {
@@ -27,15 +27,15 @@
     "price": 3588.6026
    }
   ],
-  "atr": 4.292427142857085,
-  "price": 3608.50979,
+  "atr": 4.019354999999905,
+  "price": 3618.07504,
   "session": "LONDON",
   "killzone": true,
-  "last_candle": "2026-12-02 07:30",
+  "last_candle": "2026-12-02 08:00",
   "setups": []
  },
- "updated_at_ms": 1796197104022.537,
- "heartbeat_ms": 1796197104022.537,
+ "updated_at_ms": 1796198909049.698,
+ "heartbeat_ms": 1796198909049.698,
  "paused": false,
  "last_error": null,
  "disabled": false
