@@ -4,39 +4,31 @@
  "alerted": {},
  "snapshot": {
   "bias": {
-   "bias": "BULL",
-   "range_high": 3676.87613,
-   "range_low": 3646.57404,
-   "mid": 3661.725085
+   "bias": "BEAR",
+   "range_high": 3752.9085,
+   "range_low": 3726.11365,
+   "mid": 3739.511075
   },
   "levels": [
    {
-    "name": "ASIA HIGH",
-    "price": 3690.0369
-   },
-   {
     "name": "PREV DAY HIGH",
-    "price": 3678.36386
-   },
-   {
-    "name": "ASIA LOW",
-    "price": 3636.66547
+    "price": 3776.14984
    },
    {
     "name": "PREV DAY LOW",
-    "price": 3571.30102
+    "price": 3636.66547
    }
   ],
-  "atr": 8.898294285714266,
-  "price": 3719.97864,
-  "session": "LONDON",
-  "killzone": true,
-  "last_candle": "2026-12-03 10:30",
+  "atr": 5.070878571428564,
+  "price": 3647.97791,
+  "session": "ASIA",
+  "killzone": false,
+  "last_candle": "2026-12-04 06:50",
   "setups": []
  },
- "updated_at_ms": 1796294246474.042,
- "heartbeat_ms": 1796308086988.698,
+ "updated_at_ms": 1796367408705.017,
+ "heartbeat_ms": 1796367408705.017,
  "paused": false,
- "last_error": "Unable to obtain candle data: You have run out of API credits for the day. 1856 API credits were used, with the current limit being 800. Wait for the next day or consider switching to a paid plan that will remove daily limits at https://twelvedata.com/pricing",
+ "last_error": null,
  "disabled": false
 }
