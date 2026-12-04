@@ -27,16 +27,16 @@
     "price": 3636.66547
    }
   ],
-  "atr": 4.73332357142853,
-  "price": 3635.54154,
+  "atr": 4.942303571428511,
+  "price": 3636.5865,
   "session": "LONDON",
   "killzone": true,
-  "last_candle": "2026-12-04 08:50",
+  "last_candle": "2026-12-04 09:10",
   "setups": []
  },
- "updated_at_ms": 1796374629700.429,
- "heartbeat_ms": 1796374629700.429,
+ "updated_at_ms": 1796375833660.37,
+ "heartbeat_ms": 1796376434580.6638,
  "paused": false,
- "last_error": null,
+ "last_error": "Unable to obtain candle data: You have run out of API credits for the day. 842 API credits were used, with the current limit being 800. Wait for the next day or consider switching to a paid plan that will remove daily limits at https://twelvedata.com/pricing",
  "disabled": false
 }
