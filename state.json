@@ -35,15 +35,15 @@
     "price": 3790.38048
    }
   ],
-  "atr": 0.39395142857152415,
-  "price": 3790.42197,
+  "atr": 0.277742142857213,
+  "price": 3790.54021,
   "session": "OFF-HOURS",
   "killzone": false,
-  "last_candle": "2026-12-06 22:25",
+  "last_candle": "2026-12-06 22:55",
   "setups": []
  },
- "updated_at_ms": 1796596270640.485,
- "heartbeat_ms": 1796596270640.485,
+ "updated_at_ms": 1796598082074.7869,
+ "heartbeat_ms": 1796598082074.7869,
  "paused": false,
  "last_error": null,
  "disabled": false
