@@ -19,15 +19,15 @@
     "price": 3783.38949
    }
   ],
-  "atr": 7.684264999999901,
-  "price": 3809.94177,
+  "atr": 6.41523714285706,
+  "price": 3820.9256,
   "session": "ASIA",
   "killzone": false,
-  "last_candle": "2026-12-06 23:55",
+  "last_candle": "2026-12-07 00:25",
   "setups": []
  },
- "updated_at_ms": 1796601704539.9648,
- "heartbeat_ms": 1796601704539.9648,
+ "updated_at_ms": 1796603516389.699,
+ "heartbeat_ms": 1796603516389.699,
  "paused": false,
  "last_error": null,
  "disabled": false
