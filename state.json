@@ -27,8 +27,8 @@
   "setups": []
  },
  "updated_at_ms": 1796782644731.6,
- "heartbeat_ms": 1796880612470.9739,
+ "heartbeat_ms": 1796882463609.873,
  "paused": false,
- "last_error": "HTTPSConnectionPool(host='api.twelvedata.com', port=443): Read timed out. (read timeout=25)",
+ "last_error": "Unable to obtain candle data: Quota API is not available",
  "disabled": false
 }
