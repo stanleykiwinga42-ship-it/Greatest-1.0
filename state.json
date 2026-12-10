@@ -5,30 +5,30 @@
  "snapshot": {
   "bias": {
    "bias": "NEUTRAL",
-   "range_high": 3798.81477,
-   "range_low": 3757.02166,
-   "mid": 3777.9182149999997
+   "range_high": 3852.46272,
+   "range_low": 3754.92334,
+   "mid": 3803.69303
   },
   "levels": [
    {
     "name": "PREV DAY HIGH",
-    "price": 3798.81477
+    "price": 3852.46272
    },
    {
     "name": "PREV DAY LOW",
-    "price": 3751.21915
+    "price": 3720.33084
    }
   ],
-  "atr": 9.053171428571464,
-  "price": 3750.65961,
+  "atr": 5.431240714285715,
+  "price": 3777.18882,
   "session": "ASIA",
   "killzone": false,
-  "last_candle": "2026-12-09 02:10",
+  "last_candle": "2026-12-10 06:25",
   "setups": []
  },
- "updated_at_ms": 1796782644731.6,
- "heartbeat_ms": 1796882463609.873,
+ "updated_at_ms": 1796884270551.481,
+ "heartbeat_ms": 1796884270551.481,
  "paused": false,
- "last_error": "Unable to obtain candle data: Quota API is not available",
+ "last_error": null,
  "disabled": false
 }
