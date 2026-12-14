@@ -4,7 +4,7 @@
  "alerted": {},
  "snapshot": {
   "bias": {
-   "bias": "NEUTRAL",
+   "bias": "BEAR",
    "range_high": 3729.67328,
    "range_low": 3727.93043,
    "mid": 3728.8018549999997
@@ -19,15 +19,15 @@
     "price": 3727.93043
    }
   ],
-  "atr": 6.647737142857165,
-  "price": 3722.53377,
+  "atr": 7.011261428571418,
+  "price": 3708.21733,
   "session": "ASIA",
   "killzone": false,
-  "last_candle": "2026-12-14 01:30",
+  "last_candle": "2026-12-14 02:00",
   "setups": []
  },
- "updated_at_ms": 1797212123239.439,
- "heartbeat_ms": 1797212123239.439,
+ "updated_at_ms": 1797213927566.883,
+ "heartbeat_ms": 1797213927566.883,
  "paused": false,
  "last_error": null,
  "disabled": false
