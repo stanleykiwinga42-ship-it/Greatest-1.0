@@ -6,28 +6,36 @@
   "bias": {
    "bias": "NEUTRAL",
    "range_high": 3749.84553,
-   "range_low": 3727.93043,
-   "mid": 3738.88798
+   "range_low": 3700.46718,
+   "mid": 3725.156355
   },
   "levels": [
    {
+    "name": "ASIA HIGH",
+    "price": 3749.84553
+   },
+   {
     "name": "PREV DAY HIGH",
     "price": 3740.83495
+   },
+   {
+    "name": "ASIA LOW",
+    "price": 3700.46718
    },
    {
     "name": "PREV DAY LOW",
     "price": 3727.93043
    }
   ],
-  "atr": 4.577213571428566,
-  "price": 3709.27873,
-  "session": "ASIA",
-  "killzone": false,
-  "last_candle": "2026-12-14 06:30",
+  "atr": 4.910864285714297,
+  "price": 3716.29342,
+  "session": "LONDON",
+  "killzone": true,
+  "last_candle": "2026-12-14 07:00",
   "setups": []
  },
- "updated_at_ms": 1797230165541.2559,
- "heartbeat_ms": 1797230165541.2559,
+ "updated_at_ms": 1797231970868.467,
+ "heartbeat_ms": 1797231970868.467,
  "paused": false,
  "last_error": null,
  "disabled": false
