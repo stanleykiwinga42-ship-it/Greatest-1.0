@@ -27,8 +27,8 @@
   "setups": []
  },
  "updated_at_ms": 1798164215981.3672,
- "heartbeat_ms": 1798199395148.1062,
+ "heartbeat_ms": 1798201201078.653,
  "paused": false,
- "last_error": "Unable to obtain candle data: You have run out of API credits for the day. 3628 API credits were used, with the current limit being 800. Wait for the next day or consider switching to a paid plan that will remove daily limits at https://twelvedata.com/pricing",
+ "last_error": "Unable to obtain candle data: You have run out of API credits for the day. 3770 API credits were used, with the current limit being 800. Wait for the next day or consider switching to a paid plan that will remove daily limits at https://twelvedata.com/pricing",
  "disabled": false
 }
