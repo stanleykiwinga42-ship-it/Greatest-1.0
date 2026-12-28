@@ -11,39 +11,23 @@
   },
   "levels": [
    {
-    "name": "ASIA HIGH",
-    "price": 3639.88126
-   },
-   {
-    "name": "LONDON HIGH",
-    "price": 3639.88125
-   },
-   {
     "name": "PREV DAY HIGH",
-    "price": 3648.00158
-   },
-   {
-    "name": "ASIA LOW",
-    "price": 3639.66293
-   },
-   {
-    "name": "LONDON LOW",
-    "price": 3639.66293
+    "price": 3642.13739
    },
    {
     "name": "PREV DAY LOW",
-    "price": 3633.83686
+    "price": 3623.45097
    }
   ],
-  "atr": 2.08752428571425,
-  "price": 3629.31745,
-  "session": "OFF-HOURS",
+  "atr": 3.7979378571428373,
+  "price": 3624.74613,
+  "session": "ASIA",
   "killzone": false,
-  "last_candle": "2026-12-27 23:25",
+  "last_candle": "2026-12-27 23:55",
   "setups": []
  },
- "updated_at_ms": 1798414463343.118,
- "heartbeat_ms": 1798414463343.118,
+ "updated_at_ms": 1798416269224.532,
+ "heartbeat_ms": 1798416269224.532,
  "paused": false,
  "last_error": null,
  "disabled": false
