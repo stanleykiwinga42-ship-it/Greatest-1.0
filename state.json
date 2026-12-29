@@ -35,15 +35,15 @@
     "price": 3582.43175
    }
   ],
-  "atr": 4.103995714285702,
-  "price": 3588.33558,
+  "atr": 5.0540792857143515,
+  "price": 3575.7252,
   "session": "NEW YORK",
   "killzone": true,
-  "last_candle": "2026-12-29 14:25",
+  "last_candle": "2026-12-29 14:55",
   "setups": []
  },
- "updated_at_ms": 1798554619454.097,
- "heartbeat_ms": 1798554619454.097,
+ "updated_at_ms": 1798556429618.785,
+ "heartbeat_ms": 1798556429618.785,
  "paused": false,
  "last_error": null,
  "disabled": false
