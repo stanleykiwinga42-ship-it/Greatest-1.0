@@ -15,6 +15,10 @@
     "price": 3619.12345
    },
    {
+    "name": "LONDON HIGH",
+    "price": 3623.31969
+   },
+   {
     "name": "PREV DAY HIGH",
     "price": 3642.90898
    },
@@ -23,19 +27,23 @@
     "price": 3595.57026
    },
    {
+    "name": "LONDON LOW",
+    "price": 3585.25742
+   },
+   {
     "name": "PREV DAY LOW",
     "price": 3582.43175
    }
   ],
-  "atr": 3.5616414285713875,
-  "price": 3589.32507,
+  "atr": 3.045422142857108,
+  "price": 3591.27879,
   "session": "LONDON",
   "killzone": true,
-  "last_candle": "2026-12-29 11:50",
+  "last_candle": "2026-12-29 12:20",
   "setups": []
  },
- "updated_at_ms": 1798545567155.579,
- "heartbeat_ms": 1798545567155.579,
+ "updated_at_ms": 1798547377819.813,
+ "heartbeat_ms": 1798547377819.813,
  "paused": false,
  "last_error": null,
  "disabled": false
