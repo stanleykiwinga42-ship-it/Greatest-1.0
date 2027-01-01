@@ -4,47 +4,31 @@
  "alerted": {},
  "snapshot": {
   "bias": {
-   "bias": "BEAR",
-   "range_high": 3574.48042,
-   "range_low": 3548.71134,
-   "mid": 3561.59588
+   "bias": "NEUTRAL",
+   "range_high": 3588.47382,
+   "range_low": 3569.96098,
+   "mid": 3579.2174
   },
   "levels": [
    {
-    "name": "ASIA HIGH",
-    "price": 3578.32964
-   },
-   {
-    "name": "LONDON HIGH",
-    "price": 3574.48042
-   },
-   {
     "name": "PREV DAY HIGH",
-    "price": 3571.93885
-   },
-   {
-    "name": "ASIA LOW",
-    "price": 3509.26446
-   },
-   {
-    "name": "LONDON LOW",
-    "price": 3548.71134
+    "price": 3593.63208
    },
    {
     "name": "PREV DAY LOW",
-    "price": 3513.82691
+    "price": 3509.26446
    }
   ],
-  "atr": 2.957560714285689,
-  "price": 3553.37052,
-  "session": "NEW YORK",
-  "killzone": true,
-  "last_candle": "2026-12-31 12:55",
+  "atr": 0.19108714285705122,
+  "price": 3575.96969,
+  "session": "ASIA",
+  "killzone": false,
+  "last_candle": "2027-01-01 00:05",
   "setups": []
  },
- "updated_at_ms": 1798722221508.3562,
- "heartbeat_ms": 1798761511481.672,
+ "updated_at_ms": 1798762234377.313,
+ "heartbeat_ms": 1798762234377.313,
  "paused": false,
- "last_error": "Unable to obtain candle data: You have run out of API credits for the day. 1307 API credits were used, with the current limit being 800. Wait for the next day or consider switching to a paid plan that will remove daily limits at https://twelvedata.com/pricing",
+ "last_error": null,
  "disabled": false
 }
